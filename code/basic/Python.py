@@ -6,8 +6,7 @@ readStr  = lambda: input().rstrip('\r\n')
 readInt  = lambda: int(input())
 readInts = lambda: list(map(int, input().split()))
 from decimal import *
-getcontext().prec = 50  # precision
-# getcontext().prec = 10**6  # exact integer ops if result fits
+getcontext().prec = 100  # total sig. digits (int + frac part)
 x = Decimal(str(x))
 y = Decimal("6.7")
 x *= y
