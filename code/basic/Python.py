@@ -1,6 +1,12 @@
 import sys
 # Py3.11+: int <-> str raises ValueError above 4300 digits by default
 if hasattr(sys, "set_int_max_str_digits"): sys.set_int_max_str_digits(0)
+# 10^5 位數減去 100 位數的數字：Python int 是 immutable，
+# 所以會把 10^5 位整個掃過並複製一次，是 O(10^5)，
+# 不是 O(100)（不過內部是用 2^30 進位存，
+# 10^5 位只有約 1.1×10^4 個 limb），
+# 如果要多次減小數字的話，先把要減的數 sum 起來，
+# 再與大數相減。
 input = sys.stdin.readline
 readStr  = lambda: input().rstrip('\r\n')
 readInt  = lambda: int(input())
