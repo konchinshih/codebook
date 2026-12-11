@@ -323,7 +323,7 @@
   #include "code/number-theory/linear-sieve.typ"
   #sub("Lucy (prime counting / prime sum)", "code/number-theory/Lucy.cpp")
   #sub("Black (Min25 sieve)", "code/number-theory/Black.cpp")
-  #sub("Fast GCD", "code/number-theory/FastGCD.cpp")
+  //#sub("Fast GCD", "code/number-theory/FastGCD.cpp")
   #sub("CRT", "code/number-theory/CRT.cpp")
   #sub("Extended Lucas", "code/number-theory/ExLucas.cpp")
   #sub("Divisor Block", "code/number-theory/DivisorBlock.cpp")
