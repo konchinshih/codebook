@@ -326,7 +326,7 @@
   //#sub("Fast GCD", "code/number-theory/FastGCD.cpp")
   #sub("CRT", "code/number-theory/CRT.cpp")
   #sub("Extended Lucas", "code/number-theory/ExLucas.cpp")
-  #sub("Divisor Block", "code/number-theory/DivisorBlock.cpp")
+  //#sub("Divisor Block", "code/number-theory/DivisorBlock.cpp")
   == Formulas
   #include "code/number-theory/formulas.typ"
 

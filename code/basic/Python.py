@@ -1,10 +1,13 @@
 import sys
+# Py3.11+: int <-> str raises ValueError above 4300 digits by default
+if hasattr(sys, "set_int_max_str_digits"): sys.set_int_max_str_digits(0)
 input = sys.stdin.readline
 readStr  = lambda: input().rstrip('\r\n')
 readInt  = lambda: int(input())
 readInts = lambda: list(map(int, input().split()))
 from decimal import *
 getcontext().prec = 50  # precision
+# getcontext().prec = 10**6  # exact integer ops if result fits
 x = Decimal(str(x))
 y = Decimal("6.7")
 x *= y
