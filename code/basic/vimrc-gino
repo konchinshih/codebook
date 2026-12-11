@@ -1,2 +1,2 @@
 " Gino's .vimrc "
-"no <C-h> ^  |  <C-l> $  |  h b  |  l e  |  b l  |  e h
+no h b|no l e|no b l|no e h|no <C-h> ^|no <C-l> $
