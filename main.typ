@@ -189,9 +189,9 @@
 
 
 = Basic
-  #sub("Template (Using Codebook)", "code/basic/template_codebook.cpp")
+  //#sub("Template (Using Codebook)", "code/basic/template_codebook.cpp")
   #sub("PBDS, Random", "code/basic/PBDS_and_Random.cpp")
-  #sub("Debug", "code/basic/debug.cpp")
+  //#sub("Debug", "code/basic/debug.cpp")
   == SVG Writer
   #listing("code/basic/SVGWriter.cpp")
   #listing("code/basic/SVGWriterUsage.cpp")
@@ -216,7 +216,7 @@
   #sub("Range Affine SegT: Binary Search", "code/data-structure/range-affine-binary-search.cpp")
 
 = DP
-  #sub("SOS DP", "code/dp/SOS_DP.cpp")
+  //#sub("SOS DP", "code/dp/SOS_DP.cpp")
   #sub("Divide and Conquer DP", "code/dp/DivideAndConquerDP.cpp")
   == Dynamic DP
   #include "code/dp/dynamic-dp.typ"
@@ -323,10 +323,10 @@
   #include "code/number-theory/linear-sieve.typ"
   #sub("Lucy (prime counting / prime sum)", "code/number-theory/Lucy.cpp")
   #sub("Black (Min25 sieve)", "code/number-theory/Black.cpp")
-  #sub("Fast GCD", "code/number-theory/FastGCD.cpp")
+  //#sub("Fast GCD", "code/number-theory/FastGCD.cpp")
   #sub("CRT", "code/number-theory/CRT.cpp")
   #sub("Extended Lucas", "code/number-theory/ExLucas.cpp")
-  #sub("Divisor Block", "code/number-theory/DivisorBlock.cpp")
+  //#sub("Divisor Block", "code/number-theory/DivisorBlock.cpp")
   == Formulas
   #include "code/number-theory/formulas.typ"
 
